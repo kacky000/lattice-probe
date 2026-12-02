@@ -1,0 +1,1 @@
+[![make.fun](https://make.fun/badge/nonogram-solver-01-run-20261202.svg)](https://make.fun/c/nonogram-solver-01-run-20261202) ![rank](https://make.fun/badge/nonogram-solver-01-run-20261202/kacky000/lattice-probe/rank.svg) ![reward](https://make.fun/badge/nonogram-solver-01-run-20261202/kacky000/lattice-probe/reward.svg)
